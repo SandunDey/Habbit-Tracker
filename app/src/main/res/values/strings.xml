@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Habittracker</string>
+    <string name="add_habit">Add Habit</string>
+    <string name="edit_habit">Edit Habit</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+</resources>
